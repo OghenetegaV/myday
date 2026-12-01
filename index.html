@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en-NG">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Diday · Wedding websites your guests will actually use</title>
+  <meta name="description" content="One link with your dates, venues, directions, dress code and RSVP. Wedding websites ready in 2 to 10 working days." />
+  <meta name="theme-color" content="#0B1226" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Diday · Wedding websites your guests will actually use" />
+  <meta property="og:description" content="Dates, venues, directions, dress code and RSVP, all in one link." />
+  <meta property="og:image" content="/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,100;1,9..144,300..500,100&family=Figtree:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/styles/site.css" />
+</head>
+<body class="is-loading">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Arrival -->
+  <div class="arrive" id="arrive" aria-hidden="true">
+    <svg class="arrive__name" viewBox="0 0 600 220"><text x="300" y="150" text-anchor="middle">Diday</text></svg>
+    <p class="arrive__note">Lighting the room<span id="arrivePct"></span></p>
+  </div>
+
+  <canvas id="night" aria-hidden="true"></canvas>
+  <div class="veil" id="veil" aria-hidden="true"></div>
+
+  <header class="top" id="top">
+    <div class="top__inner">
+      <a class="wordmark" href="#main" aria-label="Diday, back to top">Diday</a>
+      <nav class="top__nav" aria-label="Sections">
+        <a href="#sample">Sample site</a>
+        <a href="#prices">Prices</a>
+        <a href="#how">How it works</a>
+        <a href="#questions">Questions</a>
+      </nav>
+      <button class="music" id="music" type="button" aria-pressed="false">
+        <span class="music__icon" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="music__label">Play music</span>
+      </button>
+      <a class="top__cta js-wa" data-msg="general" href="#">WhatsApp us</a>
+    </div>
+    <audio id="song" src="/media/nocturne-op37-2.mp3" preload="none" loop></audio>
+  </header>
+
+  <main id="main">
+    <!-- Opening: the name is written in lights above -->
+    <section class="hero" data-z="11" data-veil="0">
+      <div class="wrap hero__inner">
+        <h1 class="sr-only">Diday</h1>
+        <p class="kicker" data-rise>Wedding websites</p>
+        <p class="hero__line" data-rise>One link for everything your guests need to know.</p>
+        <p class="lede" data-rise>Dates, venues, dress code and RSVP. One page, shared in one tap.</p>
+        <div class="actions" data-rise>
+          <a class="button js-wa" data-msg="general" href="#">Chat with us on WhatsApp</a>
+          <a class="textlink" href="#sample">See a sample site</a>
+        </div>
+        <p class="note" data-rise>From <span class="js-from">₦20,000</span> · Live in days</p>
+      </div>
+      <p class="hint" aria-hidden="true">Scroll, and walk in</p>
+    </section>
+
+    <!-- Why: a film floats beside this -->
+    <section class="block why" id="why" data-z="5" data-veil="0">
+      <div class="wrap">
+        <div class="why__text" data-rise>
+          <p class="script">the problem</p>
+          <h2>Wedding details shouldn't live in a group chat.</h2>
+          <p class="say">Flyers get lost. Venues change. Someone always asks about the dress code.</p>
+          <p class="say say--strong">One link fixes that.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sample -->
+    <section class="block" id="sample" data-z="-3" data-veil="0.78">
+      <div class="wrap sample">
+        <div class="sample__text" data-rise>
+          <p class="script">have a look</p>
+          <h2>Tap around. It works.</h2>
+          <p class="say">Three designs, each made personal with your photos, colours and words.</p>
+          <div class="designs-switch" role="tablist" aria-label="Choose a design">
+            <button role="tab" aria-selected="true" data-design="sample-ivory"><i style="--c:#F7F3EC"></i>Ivory</button>
+            <button role="tab" aria-selected="false" data-design="sample-midnight"><i style="--c:#0B1226"></i>Midnight</button>
+            <button role="tab" aria-selected="false" data-design="sample-adire"><i style="--c:#1F2D5C"></i>Adire</button>
+          </div>
+          <p class="design-note" id="designNote">Classic and light, with an arched portrait.</p>
+          <ul class="tags">
+            <li>Countdown</li><li>Events &amp; maps</li><li>Dress code</li><li>Aso-ebi</li><li>RSVP</li><li>Love story</li><li>Gallery</li><li>Guest Q&amp;A</li><li>Music</li>
+          </ul>
+          <p><a class="textlink" id="designOpen" href="/sample-ivory" target="_blank" rel="noopener">Open it full screen</a> &nbsp; <a class="textlink" href="/templates">See all designs side by side</a></p>
+        </div>
+        <div class="sample__device" data-rise>
+          <div class="device"><iframe class="device__screen" id="designFrame" src="/sample-ivory?embed=1" title="Sample Diday wedding website" loading="lazy"></iframe></div>
+          <p class="caption">Sample sites. The couples are fictional.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prices -->
+    <section class="block" id="prices" data-z="-16" data-veil="0.7">
+      <div class="wrap">
+        <div class="head" data-rise>
+          <p class="script">prices</p>
+          <h2>Three packages.</h2>
+          <p class="say" id="offerNote"></p>
+          <div class="currency">
+            <label for="currency" class="sr-only">Currency</label>
+            <select id="currency"></select>
+          </div>
+        </div>
+        <div class="plans" id="plans"></div>
+        <details class="compare">
+          <summary>Compare all features</summary>
+          <div class="compare__scroll"><table id="compare"></table></div>
+        </details>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="block" id="how" data-z="-24" data-veil="0.62">
+      <div class="wrap how" data-rise>
+        <p class="script">how it works</p>
+        <h2>From hello to a live link.</h2>
+        <ol class="steps" id="steps">
+          <li style="--i:0"><span>Choose a package</span></li>
+          <li style="--i:1"><span>Send your details and photos</span></li>
+          <li style="--i:2"><span>We design your site</span></li>
+          <li style="--i:3"><span>You review it</span></li>
+          <li style="--i:4"><span>Share the link</span></li>
+        </ol>
+        <details class="need">
+          <summary>What we'll need from you</summary>
+          <p>Names and photos · Date and schedule · Venues · Dress code · Colours · RSVP questions</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Guest passes -->
+    <section class="block" id="passes" data-z="-30" data-veil="0.55">
+      <div class="wrap passes">
+        <div data-rise>
+          <p class="script">for Premium</p>
+          <h2>Guest passes, checked at the door.</h2>
+          <p class="say">Every guest gets a personal QR pass. Ushers scan it at the entrance, spot repeats instantly, and you get the attendance list after.</p>
+          <p><a class="textlink js-wa" data-msg="passes" href="#">Ask about guest passes</a></p>
+        </div>
+        <figure class="pass" data-rise>
+          <div class="pass__card" id="passCard">
+            <p class="pass__for">Guest pass</p>
+            <p class="pass__couple">Bisola &amp; Tunde</p>
+            <p class="pass__date">Saturday 14 August 2027</p>
+            <div class="pass__qr" id="passQr"></div>
+            <dl class="pass__meta">
+              <div><dt>Guest</dt><dd>Mrs Funke Adeyemi</dd></div>
+              <div><dt>Admits</dt><dd>2</dd></div>
+              <div><dt>Table</dt><dd>12</dd></div>
+            </dl>
+          </div>
+          <figcaption class="caption">Scan it. It opens a chat with us.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Questions: a consultation photo leads in -->
+    <section class="block faqs" id="questions" data-z="-36" data-veil="0.72">
+      <div class="wrap faqs__grid">
+        <figure class="faqs__photo" data-rise>
+          <img src="/img/consult.webp" alt="A couple sitting with a planner who takes notes as they talk through their plans" loading="lazy" width="1800" height="1200" />
+          <figcaption><span class="script">pull up a chair</span>We're happy to talk it through.</figcaption>
+        </figure>
+        <div class="faqs__list">
+          <h2 data-rise>Frequently Asked Questions</h2>
+          <div class="faq" data-rise>
+          <details class="qa" name="faq" open>
+            <summary><span class="qa__n">01</span><span class="qa__q">How long does it take?</span><i class="qa__icon" aria-hidden="true"></i></summary>
+            <div class="qa__a"><p>2–3 working days for Basic, 3–5 for Standard, 5–10 for Premium, once we have your details and payment.</p></div>
+          </details>
+          <details class="qa" name="faq">
+            <summary><span class="qa__n">02</span><span class="qa__q">Can we make changes?</span><i class="qa__icon" aria-hidden="true"></i></summary>
+            <div class="qa__a"><p>Yes. Two to four rounds, depending on your package.</p></div>
+          </details>
+          <details class="qa" name="faq">
+            <summary><span class="qa__n">03</span><span class="qa__q">How long does it stay online?</span><i class="qa__icon" aria-hidden="true"></i></summary>
+            <div class="qa__a"><p>A year, included. We'll remind you before it ends.</p></div>
+          </details>
+          <details class="qa" name="faq">
+            <summary><span class="qa__n">04</span><span class="qa__q">Do guests need an app?</span><i class="qa__icon" aria-hidden="true"></i></summary>
+            <div class="qa__a"><p>No. It opens in any phone browser.</p></div>
+          </details>
+          <details class="qa" name="faq">
+            <summary><span class="qa__n">05</span><span class="qa__q">Can we use our own web address?</span><i class="qa__icon" aria-hidden="true"></i></summary>
+            <div class="qa__a"><p>Yes, with Premium, if the name is available.</p></div>
+          </details>
+          <details class="qa" name="faq">
+            <summary><span class="qa__n">06</span><span class="qa__q">How do we see who's coming?</span><i class="qa__icon" aria-hidden="true"></i></summary>
+            <div class="qa__a"><p>Every site has an RSVP form. Standard and Premium add a dashboard.</p></div>
+          </details>
+          <details class="qa" name="faq">
+            <summary><span class="qa__n">07</span><span class="qa__q">Who checks it before it goes live?</span><i class="qa__icon" aria-hidden="true"></i></summary>
+            <div class="qa__a"><p>You do. We send a preview for your approval.</p></div>
+          </details>
+          </div>
+          <p class="faqs__more" data-rise>Something else? <a class="textlink js-wa" data-msg="general" href="#">Ask us on WhatsApp</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Close: the second film waits here -->
+    <section class="close" id="contact" data-z="-44" data-veil="0">
+      <div class="wrap"><div class="close__inner" data-rise>
+        <p class="script script--big">with love,</p>
+        <h2>Tell us about your wedding.</h2>
+        <p class="say">Send your names and date. We'll take it from there.</p>
+        <div class="actions">
+          <a class="button js-wa" data-msg="general" href="#">Chat with us on WhatsApp</a>
+        </div>
+        <p class="close__number">Or save our number <a class="js-wa" data-msg="general" href="#" id="waNumber"></a></p>
+      </div></div>
+    </section>
+  </main>
+
+  <footer class="foot" data-z="-47">
+    <div class="wrap foot__grid">
+      <div>
+        <p class="wordmark wordmark--foot">Diday</p>
+        <p>Wedding websites, wherever you celebrate.</p>
+        <ul class="foot__contact" id="footContact"></ul>
+      </div>
+      <div class="foot__credits">
+        <p>Photographs from Unsplash and Pexels (Antoni Shkraba). Video from Mixkit.</p>
+        <p>Music: Chopin, Nocturne Op. 37 No. 2, played by Olga Gurevich (Musopen, public domain).</p>
+        <p>© <span id="year"></span> Diday · <a href="/login">Sign in</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

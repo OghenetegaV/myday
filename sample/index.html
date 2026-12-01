@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en-NG">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Bisola &amp; Tunde · Sample wedding website by Diday</title>
+  <meta name="description" content="A sample wedding website made by Diday. The couple and details are fictional." />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#F7F3EC" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Source+Sans+3:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/styles/sample.css" />
+</head>
+<body>
+  <p class="banner">This is a sample site by <a href="/" target="_top">Diday</a>. The couple and details are made up.</p>
+
+  <main class="page">
+    <header class="cover">
+      <img class="cover__photo" src="/img/couple-blue.webp" alt="A groom in a blue suit smiling at his bride" />
+      <div class="cover__text">
+        <p class="cover__pre">The wedding of</p>
+        <h1>Bisola <span>&amp;</span> Tunde</h1>
+        <p class="cover__date">Saturday 14 August 2027 · Lagos</p>
+      </div>
+    </header>
+
+    <section class="count" aria-label="Countdown to the wedding">
+      <div><b id="cdDays">0</b><span>days</span></div>
+      <div><b id="cdHours">0</b><span>hours</span></div>
+      <div><b id="cdMins">0</b><span>minutes</span></div>
+    </section>
+
+    <div class="quick">
+      <a class="btn" href="#rsvp">RSVP</a>
+      <button class="btn btn--line music" id="music" type="button" aria-pressed="false">
+        <span class="music__icon" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="music__label">Play our song</span>
+      </button>
+      <audio id="song" src="/media/nocturne-op37-2.mp3" preload="none" loop></audio>
+    </div>
+
+    <section class="part">
+      <p class="lead">We can't wait to celebrate with you. Everything you need for the weekend is on this page, so keep the link handy.</p>
+    </section>
+
+    <section class="part" id="events">
+      <h2>The weekend</h2>
+      <article class="event">
+        <p class="event__when">Friday 13 August · 4:00 pm</p>
+        <h3>Traditional engagement</h3>
+        <p>At the bride's family home, Surulere.</p>
+        <a class="maplink" href="https://maps.google.com/?q=Surulere,+Lagos" target="_blank" rel="noopener">Open in Google Maps</a>
+      </article>
+      <article class="event">
+        <p class="event__when">Saturday 14 August · 10:00 am</p>
+        <h3>Church service</h3>
+        <p>Ikoyi. Please be seated by 9:45 am.</p>
+        <a class="maplink" href="https://maps.google.com/?q=Ikoyi,+Lagos" target="_blank" rel="noopener">Open in Google Maps</a>
+      </article>
+      <article class="event">
+        <p class="event__when">Saturday 14 August · 2:00 pm</p>
+        <h3>Reception</h3>
+        <p>Victoria Island. Parking is available at the venue.</p>
+        <a class="maplink" href="https://maps.google.com/?q=Victoria+Island,+Lagos" target="_blank" rel="noopener">Open in Google Maps</a>
+      </article>
+    </section>
+
+    <section class="part" id="wear">
+      <h2>What to wear</h2>
+      <div class="colours">
+        <span style="--c:#F3EDE1">Ivory</span>
+        <span style="--c:#8FA5C4">Dusty blue</span>
+        <span style="--c:#2B3D63">Navy</span>
+      </div>
+      <p><b>Engagement:</b> aso-ebi. Blue lace for ladies, ivory aso-oke caps for gentlemen.</p>
+      <p><b>Church and reception:</b> formal, in any of our colours.</p>
+      <p class="aside">To order aso-ebi, message Auntie Bola in the family WhatsApp group before 1 July.</p>
+    </section>
+
+    <section class="part" id="story">
+      <h2>How we met</h2>
+      <p>We met in 2021 at a friend's book club, where Tunde had clearly not read the book. Bisola noticed. He asked her to explain the ending over jollof the following week, and that was that.</p>
+      <p>Four years later he proposed on a quiet Sunday at home, with her mum on video call in the background. We're so glad you'll be there for the next part.</p>
+      <div class="pics">
+        <img src="/img/rings-card.webp" alt="Two wedding rings on an envelope" loading="lazy" />
+        <img src="/img/stationery.webp" alt="Ivory place setting with a ribbon and pearls" loading="lazy" />
+      </div>
+    </section>
+
+    <section class="part" id="rsvp">
+      <h2>RSVP</h2>
+      <p>Please reply by 15 July so we can plan seating.</p>
+      <form class="form" id="rsvpForm" novalidate>
+        <label>Your full name
+          <input name="name" type="text" autocomplete="name" required />
+        </label>
+        <fieldset>
+          <legend>Will you be there?</legend>
+          <label class="choice"><input type="radio" name="coming" value="yes" checked /> Yes, I'll be there</label>
+          <label class="choice"><input type="radio" name="coming" value="no" /> Sorry, I can't make it</label>
+        </fieldset>
+        <label>How many people, including you?
+          <select name="count"><option>1</option><option selected>2</option><option>3</option><option>4</option></select>
+        </label>
+        <label>A message for us (optional)
+          <textarea name="note" rows="3"></textarea>
+        </label>
+        <p class="error" id="rsvpError" role="alert" hidden>Please add your name.</p>
+        <button class="btn" type="submit">Send reply</button>
+      </form>
+      <div class="thanks" id="rsvpThanks" hidden tabindex="-1">
+        <p class="thanks__title">Thank you, <span id="rsvpName"></span>.</p>
+        <p>This is a sample, so your reply wasn't sent anywhere. On a real Diday site, it goes straight to the couple's guest list.</p>
+      </div>
+    </section>
+
+    <section class="part" id="gifts">
+      <h2>Gifts</h2>
+      <p>Having you there is the gift. If you'd still like to give something, our details are below.</p>
+      <p class="account">Sample Bank · 0123456789 · Bisola &amp; Tunde</p>
+    </section>
+
+    <footer class="end">
+      <p class="end__names">Bisola &amp; Tunde</p>
+      <p>See you on the 14th.</p>
+      <p class="end__made"><a href="/" target="_top">Made with Diday</a></p>
+    </footer>
+  </main>
+
+  <script type="module" src="/src/sample.js"></script>
+</body>
+</html>
